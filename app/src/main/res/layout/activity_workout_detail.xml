@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Workout Title -->
+        <TextView
+            android:id="@+id/tvWorkoutTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Workout Name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- SeekBar for Reps -->
+        <TextView
+            android:id="@+id/tvRepsValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reps: 0"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp" />
+
+        <SeekBar
+            android:id="@+id/seekBarReps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="50"
+            android:layout_marginBottom="24dp" />
+
+        <!-- RadioGroup for Difficulty -->
+        <TextView
+            android:id="@+id/tvDifficultyValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Difficulty: Beginner"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/radioBeginner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Beginner"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/radioIntermediate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Intermediate"
+                android:layout_marginStart="16dp" />
+
+            <RadioButton
+                android:id="@+id/radioAdvanced"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Advanced"
+                android:layout_marginStart="16dp" />
+        </RadioGroup>
+
+        <!-- CheckBox for Favorite -->
+        <CheckBox
+            android:id="@+id/cbFavorite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mark as Favorite"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Save Progress Button -->
+        <Button
+            android:id="@+id/btnSaveProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Progress"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Share Button -->
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share Workout"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Open Tutorial Button -->
+        <Button
+            android:id="@+id/btnOpenTutorial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open YouTube Tutorial" />
+
+    </LinearLayout>
+</ScrollView>
